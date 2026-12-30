@@ -3,7 +3,7 @@ MA4/5 Crossover Backtest — XAUUSD 5M
 Replicates MQL5 logic exactly for independent verification.
 
 Usage:
-    python ma_crossover_backtest.py --data /home/abduselam/trading/data/xauusd/5m/xauusd_5m_1y.csv
+    python ma_crossover_backtest.py --data data/xauusd_5m.csv
 
 Columns expected: datetime, open, high, low, close, volume  (any order, case-insensitive)
 """
